@@ -1,0 +1,36 @@
+# Android Studio / IntelliJ IDEA
+.idea/
+*.iml
+.gradle/
+local.properties
+
+# Gradle build directories / outputs
+**/build/
+build/
+*.apk
+*.ap_
+*.aab
+
+# Specific Compiled APKs
+/app-debug.apk
+
+# Keystores / Signing Keys (Sangat Rahasia!)
+*.jks
+*.keystore
+/keystorepath/
+
+# Firebase configuration (Mengandung API keys & Client IDs)
+google-services.json
+**/google-services.json
+
+# Local Configuration & Secrets properties
+secrets.properties
+gradle.properties.user
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Log files
+*.log
